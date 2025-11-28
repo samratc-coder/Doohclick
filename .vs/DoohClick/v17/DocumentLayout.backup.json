@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\Back\\DoohClick\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4B0750CF-067E-4B04-9F10-4050761E51E7}|DoohClick\\DoohClick.csproj|d:\\back\\doohclick\\doohclick\\jobs\\popsummaryjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0750CF-067E-4B04-9F10-4050761E51E7}|DoohClick\\DoohClick.csproj|solutionrelative:doohclick\\jobs\\popsummaryjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4B0750CF-067E-4B04-9F10-4050761E51E7}|DoohClick\\DoohClick.csproj|d:\\back\\doohclick\\doohclick\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4B0750CF-067E-4B04-9F10-4050761E51E7}|DoohClick\\DoohClick.csproj|solutionrelative:doohclick\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -39,10 +43,6 @@
       "RelativeMoniker": "D:0:0:{4B0750CF-067E-4B04-9F10-4050761E51E7}|DoohClick\\DoohClick.csproj|solutionrelative:doohclick\\jobs\\popsummaryjobmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4B0750CF-067E-4B04-9F10-4050761E51E7}|DoohClick\\DoohClick.csproj|d:\\back\\doohclick\\doohclick\\jobs\\popsummaryjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4B0750CF-067E-4B04-9F10-4050761E51E7}|DoohClick\\DoohClick.csproj|solutionrelative:doohclick\\jobs\\popsummaryjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{4B0750CF-067E-4B04-9F10-4050761E51E7}|DoohClick\\DoohClick.csproj|d:\\back\\doohclick\\doohclick\\service\\icampaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4B0750CF-067E-4B04-9F10-4050761E51E7}|DoohClick\\DoohClick.csproj|solutionrelative:doohclick\\service\\icampaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -54,7 +54,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 273,
-          "SelectedChildIndex": 16,
+          "SelectedChildIndex": 17,
           "Children": [
             {
               "$type": "Bookmark",
@@ -86,7 +86,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "dotnet-tools.json",
               "DocumentMoniker": "D:\\Back\\DoohClick\\DoohClick\\.config\\dotnet-tools.json",
               "RelativeDocumentMoniker": "DoohClick\\.config\\dotnet-tools.json",
@@ -99,7 +99,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Back\\DoohClick\\DoohClick\\appsettings.json",
               "RelativeDocumentMoniker": "DoohClick\\appsettings.json",
@@ -112,7 +112,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "D:\\Back\\DoohClick\\DoohClick\\appsettings.Development.json",
               "RelativeDocumentMoniker": "DoohClick\\appsettings.Development.json",
@@ -125,7 +125,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Back\\DoohClick\\DoohClick\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "DoohClick\\Properties\\launchSettings.json",
@@ -138,7 +138,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "PopSummaryController.cs",
               "DocumentMoniker": "D:\\Back\\DoohClick\\DoohClick\\Controllers\\PopSummaryController.cs",
               "RelativeDocumentMoniker": "DoohClick\\Controllers\\PopSummaryController.cs",
@@ -150,7 +150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "CampaignService.cs",
               "DocumentMoniker": "D:\\Back\\DoohClick\\DoohClick\\Service\\CampaignService.cs",
               "RelativeDocumentMoniker": "DoohClick\\Service\\CampaignService.cs",
@@ -174,7 +174,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "PopSummaryModel.cs",
               "DocumentMoniker": "D:\\Back\\DoohClick\\DoohClick\\Models\\PopSummaryModel.cs",
               "RelativeDocumentMoniker": "DoohClick\\Models\\PopSummaryModel.cs",
@@ -186,7 +186,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "PopSummaryJobModule.cs",
               "DocumentMoniker": "D:\\Back\\DoohClick\\DoohClick\\Jobs\\PopSummaryJobModule.cs",
               "RelativeDocumentMoniker": "DoohClick\\Jobs\\PopSummaryJobModule.cs",
@@ -198,28 +198,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Back\\DoohClick\\DoohClick\\Program.cs",
               "RelativeDocumentMoniker": "DoohClick\\Program.cs",
               "ToolTip": "D:\\Back\\DoohClick\\DoohClick\\Program.cs",
               "RelativeToolTip": "DoohClick\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-14T04:50:26.508Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 0,
               "Title": "PopSummaryJob.cs",
               "DocumentMoniker": "D:\\Back\\DoohClick\\DoohClick\\Jobs\\PopSummaryJob.cs",
               "RelativeDocumentMoniker": "DoohClick\\Jobs\\PopSummaryJob.cs",
               "ToolTip": "D:\\Back\\DoohClick\\DoohClick\\Jobs\\PopSummaryJob.cs",
               "RelativeToolTip": "DoohClick\\Jobs\\PopSummaryJob.cs",
-              "ViewState": "AgIAAF8AAAAAAAAAAAAgwCUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCgAAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-14T04:49:40.34Z"
+              "WhenOpened": "2025-11-14T04:49:40.34Z",
+              "EditorCaption": ""
             }
           ]
         }
